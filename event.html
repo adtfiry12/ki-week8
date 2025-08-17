@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- onclick event  -->
+    <button onclick="alert('anda menekan saya')">klick saya</button>
+
+    <!-- getelementById  -->
+    <button id="this-button">hai</button>
+
+    <!-- getelementByClassName -->
+    <button class="my-button">hai</button>
+    <button class="my-button">hi</button>
+
+    <!-- fetElementByTagName  -->
+    <button class="my_button">text pertama</button>
+    <button class="my_button">text kedua</button>
+
+    <!-- DOM HTML  -->
+    <div id="card">
+        <h1 style="color: rebeccapurple;">hay fiqii</h1>
+    </div>
+    <script>
+        // getElementById
+        const thisButton = document.getElementById('this-button')
+        thisButton.textContent = 'teks anjay'
+
+        // getElementByClassName
+        const myButton = document.getElementsByClassName('my-button')
+        myButton[1].textContent = 'haloooo'
+
+        // getElementByTagName
+        const button = document.getElementsByTagName(button)
+        button[0].textContent = 'berubahhh'
+
+        // querySelector 
+        const selctor = document.querySelector(button)
+        selctor.textContent = 'hhiyaak'
+
+        // querySelectorAll 
+        const juge = document.querySelectorAll('.my_button')
+        juge[1].textContent = 'hiyaak'
+
+        // DOM KTML 
+        const card = document.querySelector('#card')
+        card.innerHTML = `<h2><i>berbaaahh</i></h2>`
+
+        //DOM CSS
+        const h1 = document.querySelector('#card h1')
+        h1.style.color = 'bule'
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tugas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="tombol">TEKAN SAYA</button>
+  <img id="gambar" src="pp.jpg" alt="Gambar Bebas" />
+  <p id="judul" >Yeyy Anda Benar</p>
+
+  <script>
+    document.getElementById("tombol").addEventListener("click", function () {
+      // Soal aritmatika
+      const angka1 = 40;
+      const angka2 = 3;
+      const jawabanBenar = angka1 + angka2;
+
+      const inputUser = prompt(`Hasil dari ${angka1} + ${angka2} =`);
+
+      if (parseInt(inputUser) === jawabanBenar) {
+        // Ubah background, sembunyikan tombol, tampilkan gambar
+        document.body.style.backgroundColor = "purple";
+        document.getElementById("tombol").style.display = "none";
+        document.getElementById("gambar").style.display = "block";
+        document.getElementById("judul").style.display = "block";
+      } else {
+        alert("HASIL SALAH!");
+      }
+    });
+  </script>
+</body>
+</html>
